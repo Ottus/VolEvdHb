@@ -1,0 +1,18 @@
+# Volatility3 Scanner Requirements
+# Python dependencies for the advanced Volatility3 scanner
+
+# Volatility3 framework (installed from local path)
+# The script uses the local Volatility3 installation at:
+# C:\Users\Digital Forensic\Pictures\volatility3
+
+# Standard library dependencies (no installation needed):
+# - argparse
+# - sys
+# - os
+# - logging
+# - pathlib
+# - typing
+
+# Optional dependencies for enhanced functionality:
+# rich>=13.0.0  # For beautiful terminal output
+# colorama>=0.4.6  # For cross-platform colored output
